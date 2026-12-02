@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#164e63">
+<title>Ruang Belajar BAHASA INGGRIS | Kelas 7</title>
+<style>
+:root{--navy:#123b50;--teal:#0f766e;--mint:#dff7ef;--gold:#f4b942;--ink:#183247;--muted:#637789;--paper:#f4f8fb;--white:#fff;--line:#dce7ed;--red:#b42318;--green:#16794b;--shadow:0 12px 30px rgba(18,59,80,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,#123b50,#0f766e);color:white;padding:24px max(20px,calc((100% - 1160px)/2));}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:.83rem;letter-spacing:.12em;font-weight:800;color:#bdeee1}.hero{padding:26px 0 18px;max-width:760px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;margin:8px 0 12px}.hero p{color:#e2f4f1;margin:0}.pill{border:1px solid #ffffff66;border-radius:999px;padding:6px 12px;font-size:.82rem}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}nav button{border:1px solid #ffffff55;background:#ffffff12;color:white;border-radius:999px;padding:9px 15px;font-weight:700;cursor:pointer}nav button.active,nav button:hover{background:white;color:var(--navy)}
+main{max-width:1160px;margin:26px auto;padding:0 18px 50px}.panel{display:none}.panel.active{display:block}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin:8px 0 18px}.section-head h2{margin:0;font-size:1.65rem}.section-head p{margin:4px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:7px 0}.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);font-weight:800}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{background:#ffffff18;border:1px solid #ffffff30;border-radius:14px;padding:12px}.stat strong{display:block;font-size:1.5rem}.stat span{font-size:.8rem;color:#d9efec}
+.progress-wrap{height:9px;background:#e7eff2;border-radius:20px;overflow:hidden;margin:10px 0}.progress-bar{height:100%;background:linear-gradient(90deg,#0f766e,#f4b942);width:0;transition:width .3s}
+.btn{border:0;border-radius:11px;padding:11px 17px;background:var(--teal);color:white;font-weight:800;cursor:pointer}.btn:hover{filter:brightness(.94)}.btn.secondary{background:#e5f3f0;color:var(--navy)}.btn.gold{background:var(--gold);color:#28323a}.btn.outline{background:white;color:var(--teal);border:1px solid var(--teal)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.lesson{margin-bottom:14px}.lesson summary{font-weight:800;color:var(--navy);cursor:pointer;font-size:1.08rem}.lesson[open] summary{margin-bottom:12px}.example{background:#eff8f6;border-left:4px solid var(--teal);padding:12px 15px;border-radius:8px;margin:12px 0}.step{display:flex;gap:12px;margin:10px 0}.step b{background:var(--mint);color:var(--teal);border-radius:50%;width:28px;height:28px;flex:none;text-align:center;line-height:28px}
+label{display:block;font-weight:700;margin:10px 0 5px}select,input{font:inherit;padding:10px 12px;border:1px solid #c8d7df;border-radius:10px;background:white;color:var(--ink)}select{min-width:130px}
+.quizbox{max-width:850px;margin:auto}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-weight:700;font-size:.9rem}.question{font-size:1.25rem;font-weight:800;margin:18px 0}.options{display:grid;gap:10px}.option{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:white;text-align:left;font:inherit;cursor:pointer;color:var(--ink)}.option:hover{border-color:var(--teal);background:#f3fbf9}.option.selected{border:2px solid var(--teal);background:#e9f8f4}.option:disabled{cursor:default}.feedback{padding:13px;border-radius:12px;margin-top:14px}.correct{background:#e8f7ee;color:#145c39}.incorrect{background:#fff0ed;color:#8d2119}.hidden{display:none!important}.result-score{font-size:3rem;font-weight:900;color:var(--teal);line-height:1.1}.review-item{border:1px solid var(--line);border-radius:13px;padding:15px;margin:12px 0;background:white}.review-item h4{margin:0 0 8px}.tag{font-size:.75rem;font-weight:800;border-radius:999px;padding:3px 9px}.tag.ok{background:#e4f5eb;color:#17603c}.tag.no{background:#ffebe8;color:#9a251b}.answerline{padding:8px 10px;background:#f3f7f9;border-radius:8px;margin:6px 0}.footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px}
+@media(max-width:600px){header{padding:18px}.stats{gap:7px}.stat{padding:9px}.stat strong{font-size:1.2rem}main{padding:0 12px 35px}.card{padding:16px}.hero{padding-top:20px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="topline"><div class="brand">LEARN • PRACTISE • GROW</div><span class="pill">KELAS 7 · FASE D</span></div>
+ <div class="hero"><h1>Ruang Belajar<br>BAHASA INGGRIS</h1><p>Belajar mandiri dengan materi ringkas, contoh bertahap, latihan interaktif, dan progres yang tersimpan di perangkatmu.</p></div>
+ <div class="stats">
+  <div class="stat"><strong id="statLessons">0/8</strong><span>Materi dipelajari</span></div>
+  <div class="stat"><strong id="statBest">0</strong><span>Nilai terbaik</span></div>
+  <div class="stat"><strong id="statDone">0</strong><span>Latihan selesai</span></div>
+ </div>
+ <nav aria-label="Navigasi utama">
+  <button class="active" data-tab="home">Beranda</button><button data-tab="materi">Materi</button><button data-tab="contoh">Contoh Soal</button><button data-tab="latihan">Bank Soal</button><button data-tab="progres">Progres</button>
+ </nav>
+</header>
+<main>
+<section id="home" class="panel active">
+ <div class="grid">
+  <article class="card"><div class="eyebrow">Mulai dari dasar</div><h3>Materi Kelas 7</h3><p>Pelajari 8 topik penting: greetings, introduction, pronouns, to be, simple present, descriptive text, numbers, dan prepositions.</p><button class="btn" data-go="materi">Buka materi</button></article>
+  <article class="card"><div class="eyebrow">Belajar dengan contoh</div><h3>Contoh & Pembahasan</h3><p>Lihat cara menemukan petunjuk, memilih jawaban, dan memahami alasan jawabannya.</p><button class="btn secondary" data-go="contoh">Lihat contoh</button></article>
+  <article class="card"><div class="eyebrow">Uji pemahaman</div><h3>Latihan Interaktif</h3><p>Pilih 10, 20, atau 30 soal. Urutan soal dan pilihan jawaban diacak setiap sesi.</p><button class="btn gold" data-go="latihan">Mulai latihan</button></article>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Tips belajar mandiri</h3><ol><li>Baca satu materi sampai paham.</li><li>Perhatikan contoh kalimat dan kosakata baru.</li><li>Kerjakan latihan tanpa melihat catatan terlebih dahulu.</li><li>Baca pembahasan, lalu ulangi soal yang masih salah.</li></ol><p class="muted">Progres disimpan secara lokal pada browser/perangkat yang sedang digunakan. Jika data browser dihapus atau berganti perangkat, progres tidak otomatis ikut berpindah.</p></div>
+</section>
+<section id="materi" class="panel">
+ <div class="section-head"><div><h2>Materi Pembelajaran</h2><p>Baca dan tandai materi setelah selesai dipelajari.</p></div><span class="pill" style="color:var(--teal);border-color:var(--line)" id="lessonCount">0 dari 8 selesai</span></div>
+ <div id="lessons"></div>
+</section>
+<section id="contoh" class="panel">
+ <div class="section-head"><div><h2>Contoh Soal & Pembahasan</h2><p>Ikuti langkah berpikirnya, bukan hanya menghafal jawabannya.</p></div></div>
+ <div class="grid" id="examples"></div>
+</section>
+<section id="latihan" class="panel">
+ <div class="section-head"><div><h2>Bank Soal Kelas 7</h2><p>30 soal pilihan ganda dari berbagai topik Bahasa Inggris.</p></div></div>
+ <div class="card quizbox" id="setup">
+  <h3>Atur sesi latihan</h3><p class="muted">Setiap sesi mengambil soal secara acak dan mengacak pilihan jawaban.</p>
+  <label for="questionCount">Jumlah soal</label><select id="questionCount"><option value="10">10 soal</option><option value="20">20 soal</option><option value="30" selected>30 soal</option></select>
+  <div class="actions"><button class="btn" id="startQuiz">Mulai mengerjakan</button><button class="btn outline" id="wrongOnly" disabled>Ulangi soal yang salah (0)</button></div>
+ </div>
+ <div class="card quizbox hidden" id="quiz">
+  <div class="qmeta"><span id="qCounter">Soal 1/10</span><span id="qTopic">Topic</span></div><div class="progress-wrap"><div class="progress-bar" id="quizProgress"></div></div>
+  <div class="question" id="questionText"></div><div class="options" id="options"></div>
+  <div class="actions"><button class="btn secondary" id="prevBtn">Sebelumnya</button><button class="btn" id="nextBtn" disabled>Berikutnya</button><button class="btn gold hidden" id="finishBtn">Selesaikan & lihat nilai</button></div>
+  <p class="muted" id="answeredInfo"></p>
+ </div>
+ <div class="card quizbox hidden" id="results"></div>
+</section>
+<section id="progres" class="panel">
+ <div class="section-head"><div><h2>Progres Belajarku</h2><p>Catatan belajar yang tersimpan pada perangkat ini.</p></div></div>
+ <div class="grid">
+  <div class="card"><div class="eyebrow">Materi</div><div class="result-score" id="progressLessons">0/8</div><p class="muted">Topik ditandai selesai</p></div>
+  <div class="card"><div class="eyebrow">Latihan</div><div class="result-score" id="progressAttempts">0</div><p class="muted">Sesi yang sudah diselesaikan</p></div>
+  <div class="card"><div class="eyebrow">Nilai terbaik</div><div class="result-score" id="progressBest">0</div><p class="muted">Dari seluruh sesi</p></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Riwayat latihan</h3><div id="history"><p class="muted">Belum ada latihan yang diselesaikan.</p></div><div class="actions"><button class="btn outline" id="resetProgress">Hapus progres di perangkat ini</button></div></div>
+</section>
+</main>
+<div class="footer">Ruang Belajar BAHASA INGGRIS · Kelas 7 · Belajar sedikit demi sedikit setiap hari.</div>
+<script>
+const lessons = [
+{title:"1. Greetings and Leave-taking",goal:"Menyapa, menanyakan kabar, dan berpamitan dengan sopan.",body:`<p><b>Greeting</b> digunakan saat bertemu seseorang. Pilih ungkapan sesuai waktu dan situasi.</p><ul><li>Good morning: selamat pagi (umumnya sampai sekitar pukul 12.00).</li><li>Good afternoon: selamat siang/sore.</li><li>Good evening: selamat malam saat bertemu.</li><li>Hello / Hi: halo (lebih umum dan santai).</li></ul><p><b>Asking condition:</b> How are you? — I'm fine, thank you. And you?</p><p><b>Leave-taking:</b> Goodbye, See you, See you tomorrow, Have a nice day.</p><div class="example"><b>Dialogue</b><br>A: Good morning, Sinta. How are you?<br>B: Good morning, Rani. I'm great, thank you.</div>`},
+{title:"2. Self-Introduction",goal:"Memperkenalkan diri dan menanyakan identitas orang lain.",body:`<p>Gunakan kalimat sederhana berikut untuk memperkenalkan diri.</p><ul><li>My name is Dika. / I am Dika.</li><li>I am twelve years old.</li><li>I live in Malang.</li><li>I am a student of SMP Harapan.</li><li>My hobby is reading.</li></ul><p>Untuk bertanya: <b>What is your name?</b> (Siapa namamu?), <b>Where do you live?</b> (Di mana kamu tinggal?), <b>How old are you?</b> (Berapa usiamu?)</p><div class="example">Hello! My name is Nisa. I am thirteen years old. I live in Batu. I like drawing.</div>`},
+{title:"3. Subject Pronouns & To Be",goal:"Menggunakan I, you, he, she, it, we, they serta am, is, are.",body:`<p><b>Subject pronouns</b> menggantikan nama orang atau benda.</p><ul><li>I = saya; You = kamu/kalian</li><li>He = dia laki-laki; She = dia perempuan</li><li>It = benda/hewan; We = kami/kita; They = mereka</li></ul><p><b>To be:</b> I am; He/She/It is; You/We/They are.</p><div class="example">I am a student. She is kind. They are classmates.</div><p>Kalimat negatif: She is not sad. Pertanyaan: Are they ready? — Yes, they are.</p>`},
+{title:"4. Numbers, Days, Months & Time",goal:"Menyebutkan angka, hari, bulan, dan waktu.",body:`<p><b>Numbers:</b> one (1), two (2), three (3), ten (10), twenty (20), thirty (30), one hundred (100).</p><p><b>Days:</b> Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.</p><p><b>Months:</b> January, February, March, April, May, June, July, August, September, October, November, December.</p><p><b>Time:</b> 07.00 = seven o'clock; 07.30 = half past seven; 07.15 = a quarter past seven.</p><div class="example">Today is Monday. My birthday is in August. I go to school at seven o'clock.</div>`},
+{title:"5. Simple Present Tense",goal:"Menyatakan kebiasaan, fakta, dan kegiatan sehari-hari.",body:`<p>Gunakan <b>simple present tense</b> untuk rutinitas dan fakta umum.</p><p><b>I/You/We/They + verb 1</b><br>I play football. They study English.</p><p><b>He/She/It + verb-s/es</b><br>She reads a book. He watches television.</p><p>Negatif: I do not (don't) play chess. She does not (doesn't) play chess.</p><p>Pertanyaan: Do you like milk? Does he go to school?</p><div class="example">Riko gets up at five. He takes a bath and has breakfast. He goes to school at six thirty.</div><p>Kata keterangan frekuensi: always, usually, often, sometimes, never.</p>`},
+{title:"6. Descriptive Text",goal:"Memahami teks yang menggambarkan orang, hewan, atau benda.",body:`<p><b>Descriptive text</b> menjelaskan ciri khusus suatu objek. Tujuannya membantu pembaca membayangkan objek tersebut.</p><p><b>Struktur:</b> Identification (memperkenalkan objek) dan Description (menjelaskan ciri-ciri).</p><div class="example"><b>My Cat</b><br>I have a cat. Its name is Milo. (Identification)<br>Milo has white fur and blue eyes. It is small and playful. It likes fish. (Description)</div><p>Adjectives yang sering dipakai: beautiful, small, big, friendly, clever, clean, long, short.</p>`},
+{title:"7. Articles & Prepositions",goal:"Memakai a, an, the serta kata depan tempat.",body:`<p><b>A</b> digunakan sebelum bunyi konsonan: a book, a pencil. <b>An</b> sebelum bunyi vokal: an apple, an egg. <b>The</b> untuk sesuatu yang sudah tertentu/diketahui: the sun, the classroom door.</p><p><b>Prepositions of place:</b></p><ul><li>in = di dalam (in the bag)</li><li>on = di atas/menempel (on the table)</li><li>under = di bawah (under the chair)</li><li>next to = di sebelah</li><li>behind = di belakang; in front of = di depan</li></ul><div class="example">The book is on the desk. My shoes are under the bed.</div>`},
+{title:"8. Classroom Expressions",goal:"Memahami instruksi dan ungkapan sederhana di kelas.",body:`<p>Ungkapan yang sering digunakan guru dan siswa:</p><ul><li>Open your book, please. = Bukalah bukumu.</li><li>Listen carefully. = Dengarkan baik-baik.</li><li>May I ask a question? = Bolehkah saya bertanya?</li><li>Could you repeat that, please? = Bisakah diulangi?</li><li>I don't understand. = Saya tidak mengerti.</li><li>May I borrow your pencil? = Bolehkah saya meminjam pensilmu?</li></ul><div class="example">Student: Excuse me, Ma'am. May I go to the toilet?<br>Teacher: Yes, you may.</div>`}
+];
+const questions = [
+{t:"Greetings",q:"You meet your teacher at 7 a.m. What should you say?",o:["Good morning, Ma'am.","Good night, Ma'am.","Good afternoon, Ma'am.","Goodbye, Ma'am."],a:0,e:"Pukul 07.00 termasuk morning (pagi). Sapaan yang tepat adalah Good morning."},
+{t:"Greetings",q:"A: How are you? B: ....",o:["I'm fine, thank you.","My name is Rina.","I am twelve.","See you tomorrow."],a:0,e:"How are you? menanyakan kabar. Jawaban yang sesuai adalah I'm fine, thank you."},
+{t:"Greetings",q:"Which expression is used to say goodbye?",o:["See you tomorrow.","Good morning.","How old are you?","Nice to meet you."],a:0,e:"See you tomorrow berarti sampai bertemu besok, yaitu ungkapan berpamitan."},
+{t:"Introduction",q:"Complete the sentence: '.... name is Andi.'",o:["My","I","Me","Mine"],a:0,e:"My adalah possessive adjective yang menerangkan kata benda name: My name."},
+{t:"Introduction",q:"'Where do you live?' asks about your ....",o:["address or place","age","hobby","name"],a:0,e:"Where menanyakan tempat. Where do you live? berarti di mana kamu tinggal."},
+{t:"Introduction",q:"Dina: 'I am thirteen years old.' The sentence tells us her ....",o:["age","address","hobby","school"],a:0,e:"Thirteen years old menyatakan usia (age)."},
+{t:"Pronouns",q:"Rudi is my brother. .... is friendly.",o:["He","She","It","They"],a:0,e:"Rudi adalah laki-laki tunggal, sehingga kata gantinya adalah he."},
+{t:"Pronouns",q:"My sister and I are students. .... study English.",o:["We","They","She","It"],a:0,e:"My sister and I berarti saya dan saudara perempuan saya (kami), jadi gunakan we."},
+{t:"Pronouns",q:"The books are new. .... are on the table.",o:["They","It","He","She"],a:0,e:"Books berbentuk jamak/banyak benda, sehingga kata gantinya they."},
+{t:"To Be",q:"I .... a junior high school student.",o:["am","is","are","be"],a:0,e:"Pasangan to be untuk subject I adalah am."},
+{t:"To Be",q:"My parents .... at home.",o:["are","is","am","be"],a:0,e:"My parents berarti they (jamak), sehingga menggunakan are."},
+{t:"To Be",q:"The cat .... under the chair.",o:["is","am","are","be"],a:0,e:"The cat adalah subject tunggal (it), maka to be-nya is."},
+{t:"Numbers & Time",q:"What number comes after twenty-nine?",o:["Thirty","Twenty","Nineteen","Forty"],a:0,e:"Setelah twenty-nine (29) adalah thirty (30)."},
+{t:"Numbers & Time",q:"07.30 in English is ....",o:["half past seven","seven o'clock","a quarter to seven","half past eight"],a:0,e:"07.30 adalah tiga puluh menit setelah pukul tujuh: half past seven."},
+{t:"Numbers & Time",q:"Which one is a day of the week?",o:["Wednesday","December","Morning","Thirteen"],a:0,e:"Wednesday (Rabu) adalah nama hari. December adalah bulan."},
+{t:"Simple Present",q:"My father .... coffee every morning.",o:["drinks","drink","drinking","drank"],a:0,e:"Subject my father = he (tunggal). Dalam simple present, verb ditambah -s: drinks."},
+{t:"Simple Present",q:"They .... football every Sunday.",o:["play","plays","playing","played"],a:0,e:"Subject they menggunakan verb dasar (V1) tanpa -s: play."},
+{t:"Simple Present",q:"Sinta .... to school by bus.",o:["goes","go","going","gone"],a:0,e:"Sinta = she. Kata kerja go berubah menjadi goes untuk he/she/it."},
+{t:"Simple Present",q:"Choose the correct negative sentence.",o:["He does not like tea.","He do not likes tea.","He does not likes tea.","He not like tea."],a:0,e:"Pola negatif he/she/it adalah does not + V1. Setelah does, kata kerja kembali ke bentuk dasar: like."},
+{t:"Simple Present",q:"Which adverb means 'tidak pernah'?",o:["Never","Always","Usually","Often"],a:0,e:"Never berarti tidak pernah. Always selalu, usually biasanya, often sering."},
+{t:"Descriptive",q:"The purpose of a descriptive text is to ....",o:["describe a particular person, place, or thing","tell steps to make something","retell past events","invite someone"],a:0,e:"Descriptive text bertujuan menggambarkan orang, tempat, atau benda tertentu."},
+{t:"Descriptive",q:"'My rabbit has long ears.' The word 'long' describes ....",o:["the ears","the rabbit's food","the owner","the house"],a:0,e:"Long adalah adjective yang menerangkan kata benda ears."},
+{t:"Descriptive",q:"Which word is an adjective?",o:["Beautiful","Quickly","School","Run"],a:0,e:"Beautiful (cantik/indah) adalah adjective atau kata sifat."},
+{t:"Articles & Prepositions",q:"She eats .... apple every day.",o:["an","a","the","-"],a:0,e:"Apple diawali bunyi vokal, sehingga memakai an: an apple."},
+{t:"Articles & Prepositions",q:"The pencil is .... the pencil case.",o:["in","under","behind","between"],a:0,e:"In berarti di dalam. Pensil berada di dalam tempat pensil."},
+{t:"Articles & Prepositions",q:"The picture is .... the wall.",o:["on","in","under","between"],a:0,e:"On digunakan untuk sesuatu yang menempel/berada pada permukaan, seperti gambar pada dinding."},
+{t:"Classroom",q:"Your teacher says 'Open your book'. You should ....",o:["open your book","close the door","leave the class","write your name"],a:0,e:"Open berarti membuka. Instruksi tersebut meminta siswa membuka buku."},
+{t:"Classroom",q:"You do not hear the teacher clearly. You say ....",o:["Could you repeat that, please?","Good night, teacher.","I am thirteen.","You are welcome."],a:0,e:"Ungkapan Could you repeat that, please? digunakan untuk meminta pengulangan."},
+{t:"Classroom",q:"'May I borrow your ruler?' means ....",o:["Bolehkah saya meminjam penggarismu?","Di mana penggarismu?","Saya membeli penggaris.","Ini penggarismu."],a:0,e:"May I borrow ...? adalah permintaan izin untuk meminjam sesuatu."},
+{t:"Mixed",q:"Choose the correct sentence.",o:["She is my best friend.","She are my best friend.","She am my best friend.","She be my best friend."],a:0,e:"Subject she harus dipasangkan dengan to be is: She is my best friend."}
+];
+const examples = [
+{title:"Contoh 1 · To be",q:"Mira and Rani .... classmates.",answer:"are",steps:["Temukan subject: Mira and Rani.","Dua nama berarti subject jamak, setara dengan they.","To be untuk you/we/they adalah are.","Kalimat lengkap: Mira and Rani are classmates."],why:"Are tepat karena subject terdiri atas dua orang."},
+{title:"Contoh 2 · Simple Present",q:"My brother .... (study) English every day.",answer:"studies",steps:["Kata every day menunjukkan kebiasaan (simple present).","Subject my brother sama dengan he (orang ketiga tunggal).","Study berakhiran consonant + y, sehingga y berubah menjadi ies.","Jawaban: studies."],why:"Pola he/she/it + verb-s/es. Study menjadi studies."},
+{title:"Contoh 3 · Article",q:"I have .... umbrella.",answer:"an",steps:["Perhatikan kata setelah bagian kosong: umbrella.","Umbrella diawali bunyi vokal /ʌ/.","Gunakan an sebelum bunyi vokal.","Kalimat lengkap: I have an umbrella."],why:"Pemilihan a/an didasarkan pada bunyi awal kata, bukan sekadar huruf."},
+{title:"Contoh 4 · Reading",q:"'Tono has a blue bicycle. He rides it to school.' What color is Tono's bicycle?",answer:"Blue",steps:["Baca pertanyaan: menanyakan warna sepeda Tono.","Cari informasi warna pada teks.","Teks menyebut 'a blue bicycle'.","Jawaban: Blue."],why:"Informasi jawaban tertulis langsung dalam kalimat pertama."}
+];
+const $=s=>document.querySelector(s);
+let state=loadState(), session=[], answers=[], current=0, lastWrong=[];
+function loadState(){try{return JSON.parse(localStorage.getItem("ruangBelajarEnglish7"))||{done:[],attempts:[],wrong:[]}}catch(e){return{done:[],attempts:[],wrong:[]}}}
+function save(){localStorage.setItem("ruangBelajarEnglish7",JSON.stringify(state));renderStats()}
+function shuffle(arr){let a=[...arr];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function renderStats(){let best=state.attempts.length?Math.max(...state.attempts.map(x=>x.score)):0;$("#statLessons").textContent=`${state.done.length}/8`;$("#statBest").textContent=best;$("#statDone").textContent=state.attempts.length;$("#lessonCount").textContent=`${state.done.length} dari 8 selesai`;$("#progressLessons").textContent=`${state.done.length}/8`;$("#progressAttempts").textContent=state.attempts.length;$("#progressBest").textContent=best;$("#wrongOnly").disabled=!state.wrong.length;$("#wrongOnly").textContent=`Ulangi soal yang salah (${state.wrong.length})`;renderHistory()}
+function renderLessons(){$("#lessons").innerHTML=lessons.map((l,i)=>`<details class="card lesson"><summary>${l.title}</summary><p class="muted">${l.goal}</p>${l.body}<label><input type="checkbox" class="lesson-check" data-index="${i}" ${state.done.includes(i)?"checked":""} style="min-width:auto"> Tandai materi ini sudah dipelajari</label></details>`).join("");document.querySelectorAll(".lesson-check").forEach(c=>c.addEventListener("change",e=>{let n=+e.target.dataset.index;if(e.target.checked&&!state.done.includes(n))state.done.push(n);if(!e.target.checked)state.done=state.done.filter(x=>x!==n);save()}))}
+function renderExamples(){$("#examples").innerHTML=examples.map(x=>`<article class="card"><div class="eyebrow">${x.title}</div><h3>${x.q}</h3><p><b>Jawaban: ${x.answer}</b></p>${x.steps.map((s,i)=>`<div class="step"><b>${i+1}</b><span>${s}</span></div>`).join("")}<div class="example">${x.why}</div></article>`).join("")}
+function showTab(id){document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===id));if(id==="progres")renderStats();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
+function begin(list){session=shuffle(list).map(q=>{let opts=shuffle(q.o.map((v,i)=>({v,correct:i===q.a})));return{...q,opts}});answers=Array(session.length).fill(null);current=0;$("#setup").classList.add("hidden");$("#results").classList.add("hidden");$("#quiz").classList.remove("hidden");drawQuestion()}
+function drawQuestion(){let q=session[current];$("#qCounter").textContent=`Soal ${current+1}/${session.length}`;$("#qTopic").textContent=q.t;$("#quizProgress").style.width=`${(current+1)/session.length*100}%`;$("#questionText").textContent=q.q;$("#options").innerHTML=q.opts.map((o,i)=>`<button class="option ${answers[current]===i?"selected":""}" data-opt="${i}">${String.fromCharCode(65+i)}. ${o.v}</button>`).join("");document.querySelectorAll(".option").forEach(b=>b.onclick=()=>{answers[current]=+b.dataset.opt;drawQuestion()});$("#prevBtn").disabled=current===0;$("#nextBtn").classList.toggle("hidden",current===session.length-1);$("#finishBtn").classList.toggle("hidden",current!==session.length-1);$("#nextBtn").disabled=answers[current]===null;$("#finishBtn").disabled=answers[current]===null;$("#answeredInfo").textContent=`${answers.filter(x=>x!==null).length} dari ${session.length} soal sudah dijawab.`}
+$("#startQuiz").onclick=()=>begin(questions.slice(0,+$("#questionCount").value));
+$("#wrongOnly").onclick=()=>{let list=questions.filter(q=>state.wrong.includes(q.q));if(list.length)begin(list)};
+$("#prevBtn").onclick=()=>{if(current>0){current--;drawQuestion()}};
+$("#nextBtn").onclick=()=>{if(current<session.length-1){current++;drawQuestion()}};
+$("#finishBtn").onclick=finishQuiz;
+function finishQuiz(){let correct=0,wrong=[];session.forEach((q,i)=>{if(answers[i]!==null&&q.opts[answers[i]].correct)correct++;else wrong.push(q.q)});let score=Math.round(correct/session.length*100);lastWrong=wrong;const completedQuestions=new Set(session.map(q=>q.q));state.wrong=[...new Set([...state.wrong.filter(x=>!completedQuestions.has(x)),...wrong])];state.attempts.unshift({date:new Date().toLocaleString("id-ID"),score,correct,total:session.length});state.attempts=state.attempts.slice(0,20);save();$("#quiz").classList.add("hidden");$("#results").classList.remove("hidden");$("#results").innerHTML=`<div class="eyebrow">Hasil evaluasi</div><div class="result-score">${score}</div><h3>${score>=85?"Hebat! Pertahankan prestasimu.":score>=70?"Bagus! Terus tingkatkan.":"Tetap semangat, pelajari pembahasan lalu coba lagi."}</h3><p>Kamu menjawab benar <b>${correct} dari ${session.length}</b> soal.</p><div class="progress-wrap"><div class="progress-bar" style="width:${score}%"></div></div><h3>Pembahasan setiap soal</h3>${session.map((q,i)=>{let ok=answers[i]!==null&&q.opts[answers[i]].correct;let right=q.opts.find(o=>o.correct).v;return `<div class="review-item"><span class="tag ${ok?"ok":"no"}">${ok?"BENAR":"PERLU DIPELAJARI"}</span><h4>${i+1}. ${q.q}</h4><div class="answerline">Jawabanmu: ${answers[i]===null?"Belum dijawab":q.opts[answers[i]].v}</div><div class="answerline">Jawaban benar: <b>${right}</b></div><p>${q.e}</p></div>`}).join("")}<div class="actions"><button class="btn" id="retryWrongResult" ${wrong.length?"":"disabled"}>Ulangi ${wrong.length} soal yang salah</button><button class="btn secondary" id="newQuiz">Latihan baru</button><button class="btn outline" id="goProgress">Lihat progres</button></div>`;$("#retryWrongResult").onclick=()=>{let l=questions.filter(q=>wrong.includes(q.q));if(l.length)begin(l)};$("#newQuiz").onclick=resetQuiz;$("#goProgress").onclick=()=>showTab("progres");}
+function resetQuiz(){$("#results").classList.add("hidden");$("#quiz").classList.add("hidden");$("#setup").classList.remove("hidden");}
+function renderHistory(){let h=$("#history");if(!h)return;if(!state.attempts.length){h.innerHTML='<p class="muted">Belum ada latihan yang diselesaikan.</p>';return}h.innerHTML=state.attempts.map((a,i)=>`<div class="answerline"><b>${a.score}/100</b> · ${a.correct}/${a.total} benar <span class="muted">— ${a.date}</span></div>`).join("")}
+$("#resetProgress").onclick=()=>{if(confirm("Yakin ingin menghapus seluruh progres belajar pada perangkat ini?")){state={done:[],attempts:[],wrong:[]};save();renderLessons();resetQuiz()}};
+renderLessons();renderExamples();renderStats();
+</script>
+</body>
+</html>
